@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trusted Clients</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f3f5f7;
+      padding: 40px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .title {
+      text-align: center;
+      font-size: 42px;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 40px;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 28px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .quote-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: 1px solid #e5e7eb;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      color: #cbd5e1;
+      margin-bottom: 20px;
+    }
+
+    .review {
+      font-size: 18px;
+      line-height: 1.8;
+      color: #374151;
+      margin-bottom: 30px;
+    }
+
+    .highlight {
+      color: #f59e0b;
+      font-weight: 600;
+    }
+
+    .bottom {
+      border-top: 1px solid #ececec;
+      padding-top: 18px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .bottom img {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .user-info h3 {
+      font-size: 20px;
+      color: #111827;
+      font-weight: 600;
+    }
+
+    .user-info p {
+      color: #6b7280;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1 class="title">all clients</h1>
+
+    <div class="card-grid">
+
+      <!-- 1 -->
+      <div class="card">
+        <div class="quote-icon">❝</div>
+
+        <p class="review">
+          The progress tracker is fantastic. It’s motivating to see how much I’ve improved over time. The app has a
+          great mix of common and <span class="highlight">challenging</span> words.
+        </p>
+
+        <div class="bottom">
+          <img src="rohit.webp" alt="">
+          <div class="user-info">
+            <h3>Priyanshu Rout</h3>
+            <p>Chairman </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="card">
+        <div class="quote-icon">❝</div>
+
+        <p class="review">
+          The progress tracker is fantastic. It’s motivating to see how much I’ve improved over time. The app has a
+          great mix of common and <span class="highlight">challenging</span> words.
+        </p>
+
+        <div class="bottom">
+          <img src="mukta.jpeg" alt="">
+          <div class="user-info">
+            <h3>Pritimukta Nayak</h3>
+            <p>Director</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="card">
+        <div class="quote-icon">❝</div>
+
+        <p class="review">
+          The progress tracker is fantastic. It’s motivating to see how much I’ve improved over time. The app has a
+          great mix of common and <span class="highlight">challenging</span> words.
+        </p>
+
+        <div class="bottom">
+          <img src="cr.jpeg" alt="">
+          <div class="user-info">
+            <h3>Swayamsidha swain</h3>
+            <p>Content Creator</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="card">
+        <div class="quote-icon">❝</div>
+
+        <p class="review">
+          The progress tracker is fantastic. It’s motivating to see how much I’ve improved over time. The app has a
+          great mix of common and <span class="highlight">challenging</span> words.
+        </p>
+
+        <div class="bottom">
+          <img src="rudra.jpeg" alt="">
+          <div class="user-info">
+            <h3>Rudhra pratap ghadei</h3>
+            <p>pervasive_inker_</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="card">
+        <div class="quote-icon">❝</div>
+
+        <p class="review">
+          The progress tracker is fantastic. It’s motivating to see how much I’ve improved over time. The app has a
+          great mix of common and <span class="highlight">challenging</span> words.
+        </p>
+
+        <div class="bottom">
+          <img src="subham.jpeg" alt="">
+          <div class="user-info">
+            <h3>Subham Sahoo</h3>
+            <p>nefarious_shop_47</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="card">
+        <div class="quote-icon">❝</div>
+
+        <p class="review">
+          The progress tracker is fantastic. It’s motivating to see how much I’ve improved over time. The app has a
+          great mix of common and <span class="highlight">challenging</span> words.
+        </p>
+
+        <div class="bottom">
+          <img src="sai.jpeg" alt="">
+          <div class="user-info">
+            <h3>Sai satyam sahoo</h3>
+            <p>antic_circus_76</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+
+</html>
